@@ -47,7 +47,7 @@ and turning ideas into working software.
 $ ls ~/projects
 ```
 
-<details open>
+<details>
 <summary><b>SchoolAutomationSystem</b></summary>
 
 A school automation project.
@@ -58,7 +58,7 @@ A school automation project.
 
 </details>
 
-<details open>
+<details>
 <summary><b>Meli</b></summary>
 
 A web application project.
@@ -69,7 +69,7 @@ A web application project.
 
 </details>
 
-<details open>
+<details>
 <summary><b>Meli_Back</b></summary>
 
 Backend development project.
