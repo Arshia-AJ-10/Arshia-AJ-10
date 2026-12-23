@@ -72,7 +72,4 @@ PHILOSOPHY  : Write clean code. Build useful things.
 ```bash
 $ echo "Thanks for visiting my profile."
 ```
-
-<sub>ARSHIA © 2026 | ALL RIGHTS RESERVED</sub>
-
 </div>
