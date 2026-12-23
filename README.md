@@ -1,33 +1,99 @@
-<p>
-  <a href="https://github.com/arshia-aj-10">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=arshia-aj-10&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235536681%3Fu%3D36e9d9d6a717b92c882b397897c9c6b54efb2f29%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=arshia-aj-10&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235536681%3Fu%3D36e9d9d6a717b92c882b397897c9c6b54efb2f29%26v%3D4&amp;mode=light" alt="arshia-aj-10 — Architectural Blueprint CAD" width="100%"></picture>
-  </a>
-</p>
 
-<p>
-  <a href="https://github.com/arshia-aj-10"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=arshia-aj-10&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=arshia-aj-10&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@arshia-aj-10" height="32"></picture></a>
-  <a href="https://github.com/Arshia-AJ-10/SchoolAutomationSystem"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=arshia-aj-10&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=SchoolAutomationSystem&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=arshia-aj-10&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=SchoolAutomationSystem&amp;mode=light" alt="SchoolAutomationSystem" height="32"></picture></a>
-  <a href="https://github.com/arshia-aj-10?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=arshia-aj-10&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=arshia-aj-10&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
-</p>
+<!-- CYBERPUNK DEVELOPER PROFILE -->
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=arshia-aj-10&amp;skin=blueprint-cad&amp;n=1&amp;c=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=arshia-aj-10&amp;skin=blueprint-cad&amp;n=1&amp;c=3&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
-</p>
+<div align="center">
 
-<p>
-  <a href="https://github.com/Arshia-AJ-10/SchoolAutomationSystem"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=arshia-aj-10&amp;skin=blueprint-cad&amp;i=0&amp;r=SchoolAutomationSystem&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=arshia-aj-10&amp;skin=blueprint-cad&amp;i=0&amp;r=SchoolAutomationSystem&amp;mode=light" alt="SchoolAutomationSystem" width="49%"></picture></a>&nbsp;<a href="https://github.com/Arshia-AJ-10/Meli"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=arshia-aj-10&amp;skin=blueprint-cad&amp;i=1&amp;r=Meli&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=arshia-aj-10&amp;skin=blueprint-cad&amp;i=1&amp;r=Meli&amp;mode=light" alt="Meli" width="49%"></picture></a>
-</p>
+<a href="https://github.com/arshia-aj-10">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:30105B,100:00E5FF&height=190&section=header&text=ARSHIA&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER&descSize=17&descAlignY=60&animation=fadeIn" />
+</a>
 
-<p>
-  <a href="https://github.com/Arshia-AJ-10/Meli_Back"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=arshia-aj-10&amp;skin=blueprint-cad&amp;i=2&amp;r=Meli_Back&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=arshia-aj-10&amp;skin=blueprint-cad&amp;i=2&amp;r=Meli_Back&amp;mode=light" alt="Meli_Back" width="49%"></picture></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Building+Digital+Experiences;Backend+%26+Web+Developer;Turning+Ideas+Into+Code" />
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=arshia-aj-10&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=arshia-aj-10&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
+<br/>
 
-<p>
-  <a href="https://github.com/arshia-aj-10"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=arshia-aj-10&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=arshia-aj-10&amp;skin=blueprint-cad&amp;mode=light" alt="arshia-aj-10's contribution space shooter" width="100%"></picture></a>
-</p>
+<a href="https://github.com/arshia-aj-10">
+  <img src="https://img.shields.io/badge/GitHub-Arshia--AJ--10-111111?style=for-the-badge&logo=github&logoColor=00E5FF" />
+</a>
 
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arshia-aj-10">GitSkins</a></sub>
+</div>
+
+---
+
+## `> whoami`
+
+```yaml
+name: Arshia
+role: Software Developer
+focus:
+  - Backend Development
+  - Web Applications
+  - Software Engineering
+currently_learning:
+  - Advanced Laravel
+  - System Development
+motto: "Code. Build. Improve. Repeat."
+```
+
+## `> tech_stack`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=php,laravel,js,html,css,bootstrap,mysql,git,github,python,linux,vscode&theme=dark" />
+
+</div>
+
+## `> featured_projects`
+
+<div align="center">
+
+<a href="https://github.com/Arshia-AJ-10/SchoolAutomationSystem">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Arshia-AJ-10&repo=SchoolAutomationSystem&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=BD00FF" />
+</a>
+
+<a href="https://github.com/Arshia-AJ-10/Meli">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Arshia-AJ-10&repo=Meli&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=BD00FF" />
+</a>
+
+<a href="https://github.com/Arshia-AJ-10/Meli_Back">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Arshia-AJ-10&repo=Meli_Back&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=BD00FF" />
+</a>
+
+</div>
+
+## `> github_stats`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arshia-AJ-10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=BD00FF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arshia-AJ-10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF" />
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Arshia-AJ-10&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=BD00FF&currStreakLabel=00E5FF" />
+
+</div>
+
+## `> connect`
+
+<div align="center">
+
+<a href="mailto:arshiaaj132@gmail.com">
+  <img src="https://img.shields.io/badge/Email-00E5FF?style=for-the-badge&logo=gmail&logoColor=black" />
+</a>
+
+<a href="https://github.com/Arshia-AJ-10">
+  <img src="https://img.shields.io/badge/GitHub-BD00FF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:30105B,100:050505&height=100&section=footer" />
+
+<sub>Designed & Built by Arshia | Powered by Code ⚡</sub>
+
+</div>
